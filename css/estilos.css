@@ -1,0 +1,307 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #3B2416;
+  background-color: #F6EFE6;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+}
+
+h1 {
+  font-size: 2.4rem;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: #C27C3A;
+}
+
+a:hover {
+  color: #3B2416;
+}
+
+.encabezado {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #3B2416;
+  padding: 15px 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 1.6rem;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.menu a {
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+}
+
+.menu a:hover {
+  color: #C27C3A;
+}
+
+.menu .activo,
+.menu .activo:hover {
+  background-color: #C27C3A;
+  color: #FFFFFF;
+}
+
+.contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 20px;
+}
+
+.centrado {
+  text-align: center;
+}
+
+#hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-texto {
+  flex: 1 1 350px;
+}
+
+.hero-imagen {
+  flex: 1 1 400px;
+}
+
+.hero-imagen img {
+  border-radius: 10px;
+}
+
+.boton {
+  display: inline-block;
+  background-color: #C27C3A;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 25px;
+}
+
+.boton:hover {
+  background-color: #3B2416;
+  color: #FFFFFF;
+}
+
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.tarjeta {
+  position: relative;
+  flex: 1 1 250px;
+  background-color: #FFFFFF;
+  border: 1px solid #C27C3A;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tarjetas .tarjeta:first-child {
+  border-width: 3px;
+}
+
+.tarjeta-cuerpo {
+  padding: 20px;
+}
+
+.tarjeta-cuerpo h2 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.precio {
+  font-weight: bold;
+  color: #C27C3A;
+  margin-bottom: 0;
+}
+
+.etiqueta {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #C27C3A;
+  color: #FFFFFF;
+  font-size: 0.8rem;
+  padding: 4px 12px;
+  border-radius: 15px;
+}
+
+.con-lateral {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.principal {
+  flex: 3 1 500px;
+}
+
+.principal section {
+  margin-bottom: 35px;
+}
+
+.principal img {
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.principal ul,
+.principal ol {
+  margin: 0 0 15px 25px;
+}
+
+.lateral {
+  flex: 1 1 250px;
+  background-color: #FFFFFF;
+  border-left: 5px solid #C27C3A;
+  padding: 25px;
+  align-self: flex-start;
+}
+
+.lateral ul {
+  margin: 0 0 15px 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #FFFFFF;
+}
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid #C27C3A;
+  text-align: left;
+}
+
+thead th {
+  background-color: #3B2416;
+  color: #FFFFFF;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #F6EFE6;
+}
+
+.dos-columnas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.columna {
+  flex: 1 1 350px;
+}
+
+address {
+  font-style: normal;
+  margin-bottom: 25px;
+}
+
+address p {
+  margin-bottom: 8px;
+}
+
+.horario {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.horario li {
+  padding: 8px 0;
+  border-bottom: 1px solid #C27C3A;
+}
+
+.redes {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.redes a {
+  display: inline-block;
+  background-color: #3B2416;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+.redes a:hover {
+  background-color: #C27C3A;
+}
+
+.mapa {
+  border-radius: 10px;
+}
+
+.pie {
+  background-color: #3B2416;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 25px 20px;
+}
+
+.pie p {
+  margin-bottom: 5px;
+}
+
+.pie a:hover {
+  color: #FFFFFF;
+}
